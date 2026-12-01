@@ -7,4 +7,4 @@ scikit-learn==1.9.1
 joblib==1.6.0
 anthropic==1.13.0
 pytest==9.2.0
-httpx==0.28.1
+httpx==0.29.0
